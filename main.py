@@ -31,7 +31,7 @@ CFG: dict[str, Any] = {
     "pullback_vol_mult": 1.2,
     "pullback_max_rsi": 55,
     "pace_window_bars": 90,
-    "pace_target_fills": 8,
+    "pace_target_fills": 10,
     "mr_take_profit_bps": 130,
     "mr_trail_trigger_bps": 60,
     "mr_trail_drop_bps": 15,
